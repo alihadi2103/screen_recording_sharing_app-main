@@ -17,8 +17,7 @@
 2. ⚙️ [Tech Stack](#tech-stack)
 3. 🔋 [Features](#features)
 4. 🤸 [Quick Start](#quick-start)
-5. 🔗 [Assets](#links)
-6. 🚀 [More](#more)
+  
 
 ## 🚨 Tutorial
 
@@ -26,7 +25,7 @@
 
 ## <a name="introduction">🤖 Introduction</a>
 
-Built with Next.js and Bunny.net, this Full Stack Screen Recording & Video Sharing Platform includes user authentication with "Better Auth", screen recording, video uploads, and the ability to share videos via link. Users can set videos as public or private, view AI-generated transcripts, and access metadata like video ID and URL. A built-in search bar makes finding content fast and simple.
+Next.js and Bunny.net, this Full Stack Screen Recording & Video Sharing Platform includes user authentication with "Better Auth", screen recording, video uploads, and the ability to share videos via link. Users can set videos as public or private, view AI-generated transcripts, and access metadata like video ID and URL. A built-in search bar makes finding content fast and simple.
 
 
 ## <a name="tech-stack">⚙️ Tech Stack</a>
@@ -97,7 +96,7 @@ Make sure you have the following installed on your machine:
 **Cloning the Repository**
 
 ```bash
-git clone https://github.com/adrianhajdin/screen_recording_sharing_app.git
+git clone https://github.com/alihadi2103/screen_recording_sharing_app
 cd screen_recording_sharing_app
 ```
 
